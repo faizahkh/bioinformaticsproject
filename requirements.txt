@@ -1,0 +1,8 @@
+Whta tools you need to run this entire program successfully are the following (with versions) (and what I personally used in the Google Colab workspace):
+
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.3
+matplotlib>=3.7
+seaborn>=0.12
+jupyter
