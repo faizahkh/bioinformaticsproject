@@ -37,7 +37,7 @@ Held-out test set: 114 samples (42 malignant). One test sample is about 0.9 perc
 ## How to reproduce
 
 1. Open `notebooks/WDBC_Project_Notebook.ipynb` in Google Colab (File > Open notebook > GitHub, or upload it).
-2. Upload `data/data.csv` to the Files panel on the left and wait for it to finish.
+2. Upload `data/data.csv` to the Files panel on the left and wait for it to finish. (or you can also choose to use the archive zip folder; it runs the same either way)
 3. Choose **Runtime > Run all**. Figures are saved to `figures/` and tables to `outputs/`.
 
 The random seed is fixed at 42 for the split, cross-validation, models, and permutation importance. Library versions are printed in Section 1 of the notebook.
