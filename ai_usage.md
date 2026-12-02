@@ -11,4 +11,4 @@ I used public Kaggle notebooks on the WDBC dataset as references for the general
 ## How I verified the work
 - Compared the notebook numbers with the raw data (sample counts, class balance, correlations).
 - Checked that the numbers in the report and slides match the notebook output.
-- Kept the random seed fixed (42) and confirmed the results reproduce when the notebook is re-run.
+- Kept the random seed fixed (42) and I ALWAYSSSS confirmed the results reproduce when the notebook is run each time :).
