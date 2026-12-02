@@ -1,6 +1,6 @@
 # Identifying Key Cellular Features of Breast Tumor Malignancy with Machine Learning
 
-Final project for **BIOL 3340 – Bioinformatics** (UT Arlington, Dr. Jeffrey Demuth) by **Faizah Khan**.
+Final project for **BIOL 3340 – Bioinformatics**
 
 **Research question:** Can machine learning models identify which cellular features best distinguish benign from malignant breast tumors?
 
@@ -67,4 +67,3 @@ ChatGPT, Claude, and Gemini were used for planning, coding help, debugging, and 
 - Street, W. N., Wolberg, W. H., & Mangasarian, O. L. (1993). Nuclear feature extraction for breast tumor diagnosis. *IS&T/SPIE International Symposium on Electronic Imaging*, 1905, 861–870.
 - Pedregosa, F., et al. (2011). Scikit-learn: Machine learning in Python. *Journal of Machine Learning Research*, 12, 2825–2830.
 
-The full reference list is in the final report.
